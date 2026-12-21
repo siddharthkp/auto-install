@@ -23,7 +23,7 @@
     "colors": "1.1.2",
     "detective": "5.0.2",
     "detective-es6": "1.2.0",
-    "glob": "7.1.0",
+    "glob": "14.0.6",
     "is-builtin-module": "1.0.0",
     "log-symbols": "1.0.2",
     "ora": "0.3.0",
